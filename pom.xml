@@ -74,7 +74,7 @@
         <clean-plugin.version>3.5.0</clean-plugin.version>
         <site-plugin.version>3.22.0</site-plugin.version>
         <enforcer-plugin.version>3.7.0</enforcer-plugin.version>
-        <extra-enforcer-rules.version>1.12.1</extra-enforcer-rules.version>
+        <extra-enforcer-rules.version>1.13.0</extra-enforcer-rules.version>
         <jacoco.version>0.8.16</jacoco.version>
         <versions-plugin.version>2.25.2</versions-plugin.version>
         <help-plugin.version>3.6.0</help-plugin.version>
