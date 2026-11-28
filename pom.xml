@@ -76,7 +76,7 @@
         <enforcer-plugin.version>3.7.0</enforcer-plugin.version>
         <extra-enforcer-rules.version>1.12.1</extra-enforcer-rules.version>
         <jacoco.version>0.8.16</jacoco.version>
-        <versions-plugin.version>2.25.2</versions-plugin.version>
+        <versions-plugin.version>2.25.3</versions-plugin.version>
         <help-plugin.version>3.6.0</help-plugin.version>
         <wrapper-plugin.version>3.3.4</wrapper-plugin.version>
     </properties>
