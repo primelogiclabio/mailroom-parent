@@ -60,7 +60,7 @@
              checks it). Profiles, and JaCoCo later, put JVM options for the test run in argLine. -->
         <argLine></argLine>
 
-        <junit.version>5.14.4</junit.version>
+        <junit.version>5.14.5</junit.version>
         <assertj.version>3.27.7</assertj.version>
 
         <compiler-plugin.version>3.16.0</compiler-plugin.version>
